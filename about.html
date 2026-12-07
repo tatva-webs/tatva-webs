@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Tatva Webs</title>
+<meta name="description" content="About Tatva Webs, a web design and development studio.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(sessionStorage.getItem('tw_t')){document.documentElement.classList.add('entering');sessionStorage.removeItem('tw_t')}}catch(e){}</script>
+</head>
+<body class="inner">
+<div class="loader" id="loader"><img src="logo.png" alt=""><div class="loader-bar"><span></span></div></div>
+<div class="curtain" id="curtain"><img src="logo.png" alt=""></div>
+<div class="progress" id="progress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"><span></span></div>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="glow" id="glow"></i></div>
+
+<header class="header" id="header">
+  <a href="index.html" class="brand"><img src="logo.png" alt="Tatva Webs logo" width="52" height="52"><span>TATVA <b>WEBS</b></span></a>
+  <nav class="nav" id="nav"><a href="index.html">Home</a><a href="about.html" class="active">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html" class="nav-cta">Start a project</a></nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+<section class="page-hero">
+  <p class="kicker reveal">About us</p>
+  <h1 data-split>A small studio that cares about <em>how it looks</em> and <em>how it works</em></h1>
+  <p class="lead reveal">Tatva Webs makes websites, web apps and posters for people starting or growing a business.</p>
+</section>
+<section class="section split">
+  <div>
+    <h2 data-split>Our story</h2>
+    <p class="lead reveal">Tatva Webs is a new studio. We started it because many small businesses and creators need a good-looking online presence but do not want a confusing process or a template that looks like everyone else's.</p>
+    <p class="lead reveal">So we design and code each project for the person it is for, and we keep the conversation simple. <!-- EDIT: add your own story, city and founder name here --></p>
+  </div>
+  <div class="orb reveal" aria-hidden="true"><i></i><i></i><i></i></div>
+</section>
+<section class="section">
+  <p class="kicker reveal">What we believe</p>
+  <h2 data-split>Our principles</h2>
+  <div class="grid grid-3">
+    <article class="card spot reveal"><h3>Made for your brand</h3><p>Your colours, your voice and your goals shape every screen. No copy-paste templates.</p></article>
+    <article class="card spot reveal"><h3>Phone first</h3><p>Most visitors arrive on mobile, so we design for that screen from the start.</p></article>
+    <article class="card spot reveal"><h3>Direct contact</h3><p>You speak with the people doing the work, from the first idea to launch.</p></article>
+    <article class="card spot reveal"><h3>Fast and light</h3><p>Pages that load quickly keep visitors from leaving.</p></article>
+    <article class="card spot reveal"><h3>Honest quotes</h3><p>We agree on scope and price before starting, so there are no surprises.</p></article>
+    <article class="card spot reveal"><h3>Built to grow</h3><p>Clean code that can be extended when your business needs more.</p></article>
+  </div>
+</section>
+</main>
+
+<section class="cta-band">
+  <div class="cta-inner reveal">
+    <h2 data-split>Have an idea? <em>Let's build it.</em></h2>
+    <a href="contact.html" class="btn btn-primary magnetic">Start your project</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html" class="brand"><img src="logo.png" alt="" width="44" height="44"><span>TATVA <b>WEBS</b></span></a>
+    <nav class="footer-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  </div>
+  <div class="socials">
+    <a data-link="instagram" class="magnetic">Instagram</a><a data-link="youtube" class="magnetic">YouTube</a><a data-link="whatsapp" class="magnetic">WhatsApp</a><a data-link="linkedin" class="magnetic">LinkedIn</a><a data-link="gmail" class="magnetic">Gmail</a>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Tatva Webs. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

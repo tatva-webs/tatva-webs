@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Websites, Web Apps & Design | Tatva Webs</title>
+<meta name="description" content="Tatva Webs builds landing pages, websites, web apps and poster designs.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(sessionStorage.getItem('tw_t')){document.documentElement.classList.add('entering');sessionStorage.removeItem('tw_t')}}catch(e){}</script>
+</head>
+<body class="home">
+<div class="loader" id="loader"><img src="logo.png" alt=""><div class="loader-bar"><span></span></div></div>
+<div class="curtain" id="curtain"><img src="logo.png" alt=""></div>
+<div class="progress" id="progress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"><span></span></div>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="glow" id="glow"></i></div>
+
+<header class="header" id="header">
+  <a href="index.html" class="brand"><img src="logo.png" alt="Tatva Webs logo" width="52" height="52"><span>TATVA <b>WEBS</b></span></a>
+  <nav class="nav" id="nav"><a href="index.html" class="active">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html" class="nav-cta">Start a project</a></nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <p class="kicker reveal">Web design &amp; development studio</p>
+    <h1><span class="line"><span>We build websites</span></span><span class="line"><span>people <em id="typed">remember.</em></span></span></h1>
+    <p class="sub reveal">Landing pages, business websites, web apps and posters, designed to make your brand look sharp and get you enquiries.</p>
+    <div class="actions reveal">
+      <a href="contact.html" class="btn btn-primary magnetic">Start your project</a>
+      
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span></span></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Landing Pages</span><span>Websites</span><span>Web Apps</span><span>Poster Design</span><span>Branding</span><span>UI Design</span></div></div>
+
+<section class="section">
+  <p class="kicker reveal">What we do</p>
+  <h2 data-split>Four things, done properly</h2>
+  <div class="grid">
+    <a href="services.html" class="card tilt reveal"><div class="cube"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>Landing pages</h3><p>One focused page for a product, event or offer, built to turn visitors into leads.</p></a>
+    <a href="services.html" class="card tilt reveal"><div class="orbit"><i></i><i></i><i></i></div><h3>Websites</h3><p>Fast, mobile-friendly sites for businesses, shops, creators and portfolios.</p></a>
+    <a href="services.html" class="card tilt reveal"><div class="stack"><i></i><i></i><i></i></div><h3>Web apps</h3><p>Dashboards, booking systems and custom tools that run in the browser.</p></a>
+    <a href="services.html" class="card tilt reveal"><div class="poster"><i></i><i></i></div><h3>Posters &amp; creatives</h3><p>Posters, social media posts and banners that match your brand.</p></a>
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="kicker reveal">How we work</p>
+    <h2 data-split>Simple process, clear steps</h2>
+    <p class="lead reveal">Talk, design, build, launch. You always know what happens next and who you are talking to.</p>
+    <a href="process.html" class="btn magnetic reveal">See the process</a>
+  </div>
+  <ol class="mini-steps">
+    <li class="reveal"><span>01</span>Talk about your goal</li>
+    <li class="reveal"><span>02</span>Design and feedback</li>
+    <li class="reveal"><span>03</span>Build and test</li>
+    <li class="reveal"><span>04</span>Launch and support</li>
+  </ol>
+</section>
+</main>
+
+<section class="cta-band">
+  <div class="cta-inner reveal">
+    <h2 data-split>Have an idea? <em>Let's build it.</em></h2>
+    <a href="contact.html" class="btn btn-primary magnetic">Start your project</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html" class="brand"><img src="logo.png" alt="" width="44" height="44"><span>TATVA <b>WEBS</b></span></a>
+    <nav class="footer-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  </div>
+  <div class="socials">
+    <a data-link="instagram" class="magnetic">Instagram</a><a data-link="youtube" class="magnetic">YouTube</a><a data-link="whatsapp" class="magnetic">WhatsApp</a><a data-link="linkedin" class="magnetic">LinkedIn</a><a data-link="gmail" class="magnetic">Gmail</a>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Tatva Webs. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

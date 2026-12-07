@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work | Tatva Webs</title>
+<meta name="description" content="Selected work from Tatva Webs.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{if(sessionStorage.getItem('tw_t')){document.documentElement.classList.add('entering');sessionStorage.removeItem('tw_t')}}catch(e){}</script>
+</head>
+<body class="inner">
+<div class="loader" id="loader"><img src="logo.png" alt=""><div class="loader-bar"><span></span></div></div>
+<div class="curtain" id="curtain"><img src="logo.png" alt=""></div>
+<div class="progress" id="progress"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"><span></span></div>
+<div class="bg" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="glow" id="glow"></i></div>
+
+<header class="header" id="header">
+  <a href="index.html" class="brand"><img src="logo.png" alt="Tatva Webs logo" width="52" height="52"><span>TATVA <b>WEBS</b></span></a>
+  <nav class="nav" id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html" class="active">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html" class="nav-cta">Start a project</a></nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<main>
+<section class="page-hero">
+  <p class="kicker reveal">Our work</p>
+  <h1 data-split>Projects we are <em>proud of</em></h1>
+  <p class="lead reveal">Our first projects will appear here. Want to be one of them? Get in touch.</p>
+</section>
+<section class="section">
+  <!-- EDIT: replace each .thumb with <img src="your-screenshot.png" alt="..."> and change the title -->
+  <div class="filters reveal" id="filters">
+    <button class="on" data-f="all">All</button><button data-f="web">Websites</button><button data-f="land">Landing pages</button><button data-f="app">Web apps</button><button data-f="post">Posters</button>
+  </div>
+  <div class="work-grid" id="workGrid"><a class="work-card reveal" data-cat="web" href="contact.html"><div class="thumb t0"><span>Your project here</span></div><div class="meta"><small>Website</small><h3>Project name</h3></div></a><a class="work-card reveal" data-cat="land" href="contact.html"><div class="thumb t1"><span>Your project here</span></div><div class="meta"><small>Landing page</small><h3>Project name</h3></div></a><a class="work-card reveal" data-cat="app" href="contact.html"><div class="thumb t2"><span>Your project here</span></div><div class="meta"><small>Web app</small><h3>Project name</h3></div></a><a class="work-card reveal" data-cat="post" href="contact.html"><div class="thumb t3"><span>Your project here</span></div><div class="meta"><small>Poster</small><h3>Project name</h3></div></a><a class="work-card reveal" data-cat="web" href="contact.html"><div class="thumb t0"><span>Your project here</span></div><div class="meta"><small>Website</small><h3>Project name</h3></div></a><a class="work-card reveal" data-cat="post" href="contact.html"><div class="thumb t1"><span>Your project here</span></div><div class="meta"><small>Poster</small><h3>Project name</h3></div></a></div>
+</section>
+</main>
+
+<section class="cta-band">
+  <div class="cta-inner reveal">
+    <h2 data-split>Have an idea? <em>Let's build it.</em></h2>
+    <a href="contact.html" class="btn btn-primary magnetic">Start your project</a>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top">
+    <a href="index.html" class="brand"><img src="logo.png" alt="" width="44" height="44"><span>TATVA <b>WEBS</b></span></a>
+    <nav class="footer-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="process.html">Process</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  </div>
+  <div class="socials">
+    <a data-link="instagram" class="magnetic">Instagram</a><a data-link="youtube" class="magnetic">YouTube</a><a data-link="whatsapp" class="magnetic">WhatsApp</a><a data-link="linkedin" class="magnetic">LinkedIn</a><a data-link="gmail" class="magnetic">Gmail</a>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Tatva Webs. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
