@@ -41,18 +41,21 @@
       <a href="#services" data-go>Services</a>
       <a href="#process" data-go>Process</a>
       <a href="#why" data-go>Why us</a>
+      <a href="#compare" data-go>Before/After</a>
       <a href="#faq" data-go>FAQ</a>
       <a href="#contact" data-go class="nav-cta magnetic">Start a project</a>
     </nav>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
   </header>
 
-  <!-- Section dots -->
+  <!-- Section dots (same order as the 3D shapes) -->
   <nav class="dots" id="dots" aria-label="Sections">
     <a href="#home" data-go data-tip="Home"></a>
+    <a href="#story" data-go data-tip="Story"></a>
     <a href="#services" data-go data-tip="Services"></a>
     <a href="#process" data-go data-tip="Process"></a>
     <a href="#why" data-go data-tip="Why us"></a>
+    <a href="#compare" data-go data-tip="Before / After"></a>
     <a href="#faq" data-go data-tip="FAQ"></a>
     <a href="#contact" data-go data-tip="Contact"></a>
   </nav>
@@ -61,13 +64,14 @@
     <!-- 0 · HERO (the big 3D text "TATVA WEBS" is drawn in WebGL) -->
     <section class="hero" id="home">
       <h1 class="vh">Tatva Webs. We build websites people remember.</h1>
-      <div class="hero-bottom">
-        <span class="pill reveal">Websites · Landing pages · Web apps · Posters</span>
+      <div class="hero-bottom" id="heroBottom">
+        <span class="pill reveal"><i class="live"></i>Websites · Landing pages · Web apps · Posters</span>
         <p class="lead reveal">We design and build sharp, fast, mobile-friendly websites that make your brand look premium and bring you enquiries.</p>
         <div class="actions reveal">
           <a href="#contact" data-go class="btn btn-primary magnetic">Start your project</a>
           <a href="#services" data-go class="btn magnetic">See what we do</a>
         </div>
+        <p class="tip reveal">Tip: click anywhere on the page to make the 3D cubes blast.</p>
       </div>
       <div class="scroll-hint" aria-hidden="true"><i></i><span>Scroll</span></div>
     </section>
@@ -78,7 +82,14 @@
       </div>
     </div>
 
-    <!-- 1 · SERVICES (3D ring carousel) -->
+    <!-- 1 · STORY: words light up as you scroll (pinned) -->
+    <section class="statement" id="story">
+      <div class="pin">
+        <p class="scrub" id="scrub">Your website is the first thing a customer sees. We make sure it is the thing they <em>remember.</em></p>
+      </div>
+    </section>
+
+    <!-- 2 · SERVICES (3D ring carousel) -->
     <section class="section" id="services">
       <p class="eyebrow reveal">What we make</p>
       <h2 class="split" data-split>Six things, <em>built properly.</em></h2>
@@ -128,30 +139,67 @@
       </div>
     </section>
 
-    <!-- 2 · PROCESS -->
+    <!-- 3 · PROCESS -->
     <section class="section" id="process">
       <p class="eyebrow reveal">How a project runs</p>
       <h2 class="split" data-split>From idea to <em>launch.</em></h2>
       <ol class="timeline" id="timeline">
-        <li class="step glass reveal"><span class="num">01</span><div><h3>Talk</h3><p>You tell us your goal, audience, budget and deadline.</p></div></li>
-        <li class="step glass reveal"><span class="num">02</span><div><h3>Design</h3><p>We share a layout and visual style for your feedback.</p></div></li>
-        <li class="step glass reveal"><span class="num">03</span><div><h3>Build</h3><p>We code it, then test it on phones, tablets and desktops.</p></div></li>
-        <li class="step glass reveal"><span class="num">04</span><div><h3>Launch</h3><p>We put it online and show you how to manage it.</p></div></li>
+        <li class="step glass reveal" data-anim="left"><span class="num">01</span><div><h3>Talk</h3><p>You tell us your goal, audience, budget and deadline.</p></div></li>
+        <li class="step glass reveal" data-anim="left"><span class="num">02</span><div><h3>Design</h3><p>We share a layout and visual style for your feedback.</p></div></li>
+        <li class="step glass reveal" data-anim="left"><span class="num">03</span><div><h3>Build</h3><p>We code it, then test it on phones, tablets and desktops.</p></div></li>
+        <li class="step glass reveal" data-anim="left"><span class="num">04</span><div><h3>Launch</h3><p>We put it online and show you how to manage it.</p></div></li>
       </ol>
     </section>
 
-    <!-- 3 · WHY -->
+    <!-- 4 · WHY -->
     <section class="section" id="why">
       <p class="eyebrow reveal">Why Tatva Webs</p>
       <h2 class="split" data-split>Built around <em>your brand.</em></h2>
       <div class="grid3">
-        <article class="card glass tilt reveal"><b class="big">01</b><h3>Made for you</h3><p>Your colours, your voice and your goals shape every screen. No copy-paste templates.</p></article>
-        <article class="card glass tilt reveal"><b class="big">02</b><h3>Phone first</h3><p>Most visitors arrive on mobile, so we design for that screen from the start.</p></article>
-        <article class="card glass tilt reveal"><b class="big">03</b><h3>Direct contact</h3><p>You speak with the people doing the work, from first idea to launch.</p></article>
+        <article class="card glass tilt reveal" data-anim="flip"><b class="big">01</b><h3>Made for you</h3><p>Your colours, your voice and your goals shape every screen. No copy-paste templates.</p></article>
+        <article class="card glass tilt reveal" data-anim="flip"><b class="big">02</b><h3>Phone first</h3><p>Most visitors arrive on mobile, so we design for that screen from the start.</p></article>
+        <article class="card glass tilt reveal" data-anim="flip"><b class="big">03</b><h3>Direct contact</h3><p>You speak with the people doing the work, from first idea to launch.</p></article>
       </div>
     </section>
 
-    <!-- 4 · FAQ -->
+    <!-- 5 · BEFORE / AFTER -->
+    <section class="section" id="compare">
+      <p class="eyebrow reveal">Before &amp; after</p>
+      <h2 class="split" data-split>Same business. <em>New impression.</em></h2>
+      <div class="ba-wrap" id="baWrap">
+        <div class="ba reveal" data-anim="zoom" id="ba" data-cursor="Drag" style="--p:100">
+          <!-- AFTER (a Tatva-style design) -->
+          <div class="pane after" aria-label="After: a modern design">
+            <div class="m-nav"><b>Your Brand</b><span>Home</span><span>Services</span><span>About</span><i class="m-btn">Contact</i></div>
+            <div class="m-body">
+              <div class="m-copy">
+                <small>WELCOME</small>
+                <h4>Fresh ideas.<br><em>Fast results.</em></h4>
+                <p>Clean design that makes customers trust you in seconds.</p>
+                <i class="m-btn lg">Get started</i>
+              </div>
+              <div class="m-orb"><i></i><i></i><i></i></div>
+            </div>
+            <div class="m-chips"><span>Mobile ready</span><span>Fast loading</span><span>Easy to contact</span></div>
+          </div>
+          <!-- BEFORE (a typical outdated site) -->
+          <div class="pane before" aria-label="Before: an outdated design">
+            <div class="o-head">WELCOME TO OUR WEBSITE!!!</div>
+            <div class="o-links"><a>Home</a> | <a>About Us</a> | <a>Products</a> | <a>Contact Us</a> | <a>Gallery</a></div>
+            <div class="o-body">
+              <div class="o-img">IMAGE</div>
+              <div class="o-text">We are a family business. We sell good products at good price. <span class="o-new">NEW!</span> Please contact us. Call now!!! Best quality in the city.</div>
+            </div>
+            <p class="o-count">You are visitor number 001234</p>
+          </div>
+          <div class="ba-handle" id="baHandle" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-label="Move to compare before and after"><span>&#8596;</span></div>
+          <b class="ba-tag l">Before</b><b class="ba-tag r">After</b>
+        </div>
+      </div>
+      <p class="ba-note reveal">Example mock-up for illustration. Drag the handle, or just scroll.</p>
+    </section>
+
+    <!-- 6 · FAQ -->
     <section class="section" id="faq">
       <p class="eyebrow reveal">Questions</p>
       <h2 class="split" data-split>Quick <em>answers.</em></h2>
@@ -163,14 +211,14 @@
       </div>
     </section>
 
-    <!-- 5 · CONTACT (the 3D text "LET'S TALK" is drawn in WebGL) -->
+    <!-- 7 · CONTACT (the 3D text "LET'S TALK" is drawn in WebGL) -->
     <section class="section contact" id="contact">
       <h2 class="vh">Let's talk about your project</h2>
       <form id="form" class="glass reveal">
         <input name="name" placeholder="Your name" aria-label="Your name" required>
         <input name="email" type="email" placeholder="Your email" aria-label="Your email" required>
         <select name="service" aria-label="Service">
-          <option>Landing page</option><option>Website</option><option>Web app</option><option>Poster design</option>
+          <option>Landing page</option><option>Website</option><option>Web app</option><option>Poster design</option><option>Branding</option><option>UI / UX design</option>
         </select>
         <textarea name="message" rows="3" placeholder="Tell us about your project" aria-label="Project details" required></textarea>
         <button class="btn btn-primary magnetic" type="submit">Send via email</button>
@@ -180,13 +228,19 @@
         <a data-link="instagram" class="magnetic">Instagram</a>
         <a data-link="youtube" class="magnetic">YouTube</a>
         <a data-link="whatsapp" class="magnetic">WhatsApp</a>
-        <a data-link="linkedin" class="magnetic">LinkedIn</a>
+        <!-- LinkedIn: add <a data-link="linkedin" class="magnetic">LinkedIn</a> here later and set the link in script.js -->
         <a data-link="gmail" class="magnetic">Gmail</a>
       </div>
     </section>
   </main>
 
+  <!-- Floating WhatsApp button (link comes from script.js) -->
+  <a class="wa magnetic" data-link="whatsapp" data-tip="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+
   <footer>&copy; <span id="year"></span> Tatva Webs. All rights reserved.</footer>
   <script src="script.js"></script>
+  <script src="chatbot.js"></script>
 </body>
 </html>
